@@ -1,0 +1,25 @@
+{
+  "METADATA_VERSION": 20002,
+  "allow_disabled_algorithms": false,
+  "gato.apk": {
+    "hash": "f7cd117bda25f9cc1f37c585c3c0dd5e632a8962c3d4b793d29f4a838a96f2ed",
+    "hashType": "sha256",
+    "uses-permission": [],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": [],
+    "packageName": "com.enilam.gato",
+    "versionCode": 1,
+    "name": "Gato",
+    "versionName": "1.0",
+    "minSdkVersion": 24,
+    "targetSdkVersion": 34,
+    "sig": "df3e6481b5f634ae01308a3458f875f7",
+    "signer": "57f892bd2ccccfbadba345c1031a50ec190a9729c9d5b162d4bae3a46a28815a",
+    "size": 16861,
+    "apkName": "gato.apk",
+    "added": 1796037461.312292
+  }
+}
